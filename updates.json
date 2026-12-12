@@ -1,3 +1,18 @@
 {
-  "addons": {}
+  "addons": {
+    "echo-desktop@nathanovide": {
+      "updates": [
+        {
+          "version": "0.4.0",
+          "update_link": "https://nathanovide.github.io/echo-firefox-updates/xpi/echo-firefox-0.4.0.xpi",
+          "update_hash": "sha256:5ea3a60c6dabde30b2ecfd70e62cd1584f5372833facfd5c5ace980f957971cb",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
+        }
+      ]
+    }
+  }
 }
